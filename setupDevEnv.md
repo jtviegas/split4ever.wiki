@@ -59,7 +59,7 @@ As an example, check `'/api/collections'` endpoint defined in `index.js` . It po
     `</script>`  
     `</head>`  
     `<body id="main"> </body>` 
-* all javascript classes are extending `Module` class defined in `src/ui/js/base/module.js`
+* all javascript classes are extending `Module` class defined in `src/ui/js/base/module.js`  
 * `APP` is a global javascript object, providing two functions, `run` and `findModule`,  defined in `src/ui/js/main.js` which purpose is to bootstrap the application creating an `app` object based on the `App` class, defined in `src/ui/js/app.js`. It also defines the modules in the application ( see `appModulesConf` object ) ;
 
  
