@@ -26,6 +26,18 @@
  * ui - single-page-application (spa) html, css, javascript and other resource files
 * dist - distribution folder, compiled artifacts
 * scripts - dev process scripts, to deploy and test or manage any other dev life cycle stage
+* qa - quality assurance folder: unit tests, nowadays only backend tests. Unit tests to `model.js` are implemented to assert mongo db collections editing. Try to run it from the main folder with: `grunt cafemocha`
 
+### backend
+
+#### use cases
+* provide the spa - we'll do this with `express.static` routing in `index.js`; 
+* provide read-only rest api to the mongo db collections through the application http port;
+* provide read/write rest api to the mongo db collections through the application https port;
+
+#### guidelines
+Every use case will comprise one endpoint with its associated router implementation.  
+Every router should then be defined in a folder under `src/backend`. That folder should have a `route.js` file that would define all the endpoint methods.  
+As an example, check `'/api/collections'` endpoint defined in `index.js` . It points then to the `route.js` existing in the `collections` folder. `route.js` then defines all the methods in the endpoint and uses other js dependencies to fulfill its purpose( see `functions.js` ).
 
 
