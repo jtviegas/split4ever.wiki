@@ -1,4 +1,4 @@
-# Setting up development environment
+# development environment
 
 ## setup steps
 1. install node  
