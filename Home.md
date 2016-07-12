@@ -2,4 +2,5 @@
 
 ##Index
 * [development environment](setupDevEnv)
+* [specification](specs)
 
